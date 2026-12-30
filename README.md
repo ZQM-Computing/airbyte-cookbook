@@ -27,6 +27,10 @@ A **Airbyte cookbook** — connector-based ELT into Postgres and DuckDB. Fleet D
 
 Data engineers who prefer configured connectors over hand-written pipelines.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
